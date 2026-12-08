@@ -1,7 +1,7 @@
 #define CATCH_CONFIG_MAIN
 #include "catch.hpp"
 
-#include "project/graph.h"
+#include "../include/project/graph.h"
 
 #include <algorithm>
 #include <stdexcept>

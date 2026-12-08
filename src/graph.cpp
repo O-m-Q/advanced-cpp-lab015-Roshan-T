@@ -1,4 +1,4 @@
-#include "project/graph.h"
+#include "../include/project/graph.h"
 
 #include <algorithm>
 #include <queue>
